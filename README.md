@@ -1,7 +1,7 @@
 # Sentiment-Analysis: Effect of AI on the environment
 ## 📌 Project Overview
  
-This project analyzes public discourse on the environmental impact of artificial intelligence using sentiment analysis. Public opinion (Reddit,Twitter) and expert (scholarly) sources are web-scraped, processed, cleaned, and split into text chunks to handle long-form content, then classified using NLP models to assess sentiment trends. The goal is to understand how AI’s environmental footprint is perceived across different sources.
+This project is a collaborative project that analyzes public discourse on the environmental impact of artificial intelligence using sentiment analysis. Public opinion (Reddit,Twitter) and expert (scholarly) sources are web-scraped, processed, cleaned, and split into text chunks to handle long-form content, then classified using NLP models to assess sentiment trends. The goal is to understand how AI’s environmental footprint is perceived across different sources.
 
 ## 🎯 Objectives
 - Curate a dataset of public (reddit and news articles) and expert (scholarly) discourse to capture a
